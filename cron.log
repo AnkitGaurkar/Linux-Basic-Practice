@@ -1,0 +1,25 @@
+/bin/sh: 1: usr/bin/bash: not found
+/bin/sh: 1: usr/bin/bash: not found
+/bin/sh: 1: usr/bin/bash: not found
+/bin/sh: 1: usr/bin/bash: not found
+25-08_19_11-46
+backup Completed
+25-08_19_11-47
+backup Completed
+25-08_19_11-48
+backup Completed
+25-08_19_11-49
+backup Completed
+25-08_19_11-50
+backup Completed
+25-08_19_11-51
+backup Completed
+25-08_19_12-43
+Completed 5.0 KiB/5.0 KiB (188.7 KiB/s) with 1 file(s) remainingupload: backups/backup-25-08_19_12-43.zip to s3://ankitbackup-bucket/backup-25-08_19_12-43.zip
+backup Completed & uploaded to S3
+25-08_19_12-44
+Completed 5.0 KiB/5.0 KiB (153.0 KiB/s) with 1 file(s) remainingupload: backups/backup-25-08_19_12-44.zip to s3://ankitbackup-bucket/backup-25-08_19_12-44.zip
+backup Completed & uploaded to S3
+25-08_19_12-45
+Completed 5.0 KiB/5.0 KiB (166.7 KiB/s) with 1 file(s) remainingupload: backups/backup-25-08_19_12-45.zip to s3://ankitbackup-bucket/backup-25-08_19_12-45.zip
+backup Completed & uploaded to S3
